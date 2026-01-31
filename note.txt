@@ -1,0 +1,42 @@
+1- Styles                  ===> tailwindCSS
+2- Icons                   ===> fontAwesome
+3-Fonts      ===> next     ===> font optimization
+4- API                     ===> axios
+5- Working with Forms      ===> react-hook-form
+6- Validation              ===> zod
+7- client state management ===> redux
+8- server state management ===> tanstack query
+9- Authentication          ===> next-auth
+10- toast                  ===> react-toastify
+
+
+
+
+PAGES
+
+1- Not Found Page
+2- Account details Page
+3- Brands Page
+4-Cart Page
+5- Categories Page
+6- Wishlist Page
+7- Home Page
+8- Product Details Page
+9- Orders Page
+10-signin Page
+11- Signup Page
+12-forgot Password Page
+13-Reset Password Page
+14-Checkout Page
+15-terms and conditions Page
+16-Privacy Policy Page
+17-About Us Page
+18-Contact Us Page
+19- Profile Page
+
+
+
+PROBLEMS
+Link and NavLink msh sha8aleen 
+tailwind.config.js msh mawgood
+so tailwind msh sha8al abadan 
